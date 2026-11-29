@@ -82,3 +82,6 @@ val recognizer = TextRecognition.getClient(ChineseTextRecognizerOptions.Builder(
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Blog
+[Android OCR with Tesseract 5 and ML Kit: Build a Side-by-Side Comparison App](https://www.dynamsoft.com/codepool/making-an-android-ocr-application-with-tesseract.html)
