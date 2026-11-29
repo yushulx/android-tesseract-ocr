@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Landscape: a shorter header leaves room for the image and the result cards. -->
+    <dimen name="header_padding_top">8dp</dimen>
+    <dimen name="header_padding_bottom">10dp</dimen>
+    <dimen name="header_title_size">20sp</dimen>
+    <dimen name="header_subtitle_size">10sp</dimen>
+    <dimen name="image_card_height">200dp</dimen>
+    <dimen name="content_horizontal_padding">16dp</dimen>
+</resources>

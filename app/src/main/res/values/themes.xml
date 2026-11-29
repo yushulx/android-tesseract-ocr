@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.OcrLab" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/ocean_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/ocean_100</item>
+        <item name="colorOnPrimaryContainer">@color/ocean_900</item>
+        <item name="colorSecondary">@color/ink_700</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/surface_app</item>
+        <item name="colorOnSurface">@color/ink_900</item>
+        <item name="colorSurfaceVariant">#E6EEF0</item>
+        <item name="colorOnSurfaceVariant">@color/ink_500</item>
+        <item name="colorOutline">@color/stroke</item>
+        <item name="android:colorBackground">@color/surface_app</item>
+
+        <!-- The gradient header paints behind the status bar, so its icons must be light. -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">@color/surface_app</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="materialButtonStyle">@style/Widget.OcrLab.Button</item>
+        <item name="materialCardViewStyle">@style/Widget.OcrLab.Card</item>
+    </style>
+
+    <style name="Widget.OcrLab.Button" parent="Widget.Material3.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+
+    <style name="Widget.OcrLab.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">46dp</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="strokeColor">@color/stroke_strong</item>
+        <item name="android:textColor">@color/ocean_900</item>
+        <item name="iconTint">@color/ocean_700</item>
+        <item name="iconPadding">5dp</item>
+        <item name="iconSize">18dp</item>
+    </style>
+
+    <style name="Widget.OcrLab.Button.Tonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">46dp</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">10dp</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="backgroundTint">@color/ocean_100</item>
+        <item name="android:textColor">@color/ocean_900</item>
+        <item name="iconTint">@color/ocean_700</item>
+        <item name="iconPadding">5dp</item>
+        <item name="iconSize">18dp</item>
+    </style>
+
+    <style name="Widget.OcrLab.EngineButton" parent="Widget.Material3.Button">
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">6dp</item>
+        <item name="android:paddingEnd">6dp</item>
+        <item name="android:backgroundTint">@color/engine_button_bg</item>
+        <item name="android:textColor">@color/engine_button_text</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="cornerRadius">11dp</item>
+        <item name="rippleColor">#33FFFFFF</item>
+    </style>
+
+    <style name="Widget.OcrLab.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/surface_card</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/stroke</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="TextAppearance.OcrLab.SectionLabel" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textColor">@color/ink_500</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0.04</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+</resources>

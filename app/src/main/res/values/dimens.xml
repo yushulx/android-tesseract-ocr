@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="header_padding_top">14dp</dimen>
+    <dimen name="header_padding_bottom">18dp</dimen>
+    <dimen name="header_title_size">27sp</dimen>
+    <dimen name="header_subtitle_size">12sp</dimen>
+    <dimen name="image_card_height">298dp</dimen>
+    <dimen name="content_horizontal_padding">16dp</dimen>
+</resources>

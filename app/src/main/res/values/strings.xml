@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OCR Lab</string>
+    <string name="app_tagline">Tesseract 5 vs ML Kit · on-device text recognition</string>
+
+    <string name="engine_tesseract">Tesseract</string>
+    <string name="engine_mlkit">ML Kit</string>
+    <string name="engine_compare">Compare</string>
+
+
+    <string name="empty_title">No image yet</string>
+    <string name="empty_body">Pick a photo, take a picture, or load the sample receipt.</string>
+
+    <string name="action_gallery">Gallery</string>
+    <string name="action_camera">Camera</string>
+    <string name="action_sample">Sample</string>
+    <string name="action_extract">Extract text</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="action_close">Close</string>
+
+    <string name="source_sample">Sample receipt</string>
+    <string name="source_gallery">Gallery</string>
+    <string name="source_camera">Camera</string>
+    <string name="source_shared">Shared image</string>
+    <string name="source_default">Image</string>
+
+    <string name="status_idle">Ready. All recognition runs on this device.</string>
+    <string name="status_running">Running %1$s…</string>
+    <string name="status_done">Finished in %1$s.</string>
+    <string name="status_working">Working…</string>
+    <string name="results_label">Recognition results</string>
+    <string name="status_no_image">Load an image first.</string>
+    <string name="status_camera_missing">No camera app is available on this device.</string>
+    <string name="status_load_failed">Could not open that image.</string>
+    <string name="status_copied">Text copied to the clipboard.</string>
+
+    <string name="result_chars">%1$d chars</string>
+    <string name="result_words">%1$d words</string>
+    <string name="result_lines">%1$d lines</string>
+    <string name="result_confidence">%1$d%% conf.</string>
+    <string name="result_confidence_na">n/a conf.</string>
+    <string name="result_empty">No text was detected in this image.</string>
+    <string name="result_fastest">Fastest</string>
+
+    <string name="summary_title">Speed comparison</string>
+    <string name="summary_body">%1$s\n%2$s\n%3$s was %4$s× faster on this image.</string>
+    <string name="summary_same">%1$s\n%2$s\nBoth engines took the same time on this image.</string>
+
+    <string name="cd_selected_image">Selected image</string>
+    <string name="cd_about">About this sample</string>
+
+    <string name="about_title">About OCR Lab</string>
+    <string name="about_body">OCR Lab runs two offline engines on the same image so you can compare speed and text quality:\n\n• Tesseract 5.5.1 via Tesseract4Android 4.9.0, using the tessdata_fast English model.\n• ML Kit Text Recognition v2 16.0.1, using the bundled Latin model.\n\nImages are downscaled to 2000 px on the long edge before recognition. Your photos never leave the device.</string>
+
+    <string name="footer_privacy">On-device only · no network calls during recognition</string>
+</resources>

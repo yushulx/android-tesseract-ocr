@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink_900">#0B1E22</color>
+    <color name="ink_700">#294247</color>
+    <color name="ink_500">#5C7378</color>
+
+    <color name="ocean_900">#0B3C49</color>
+    <color name="ocean_700">#12616F</color>
+    <color name="ocean_500">#0F7A8A</color>
+    <color name="ocean_100">#D7EFF2</color>
+    <color name="ocean_050">#EAF6F8</color>
+
+    <color name="surface_app">#F4F8F9</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="stroke">#E1EBED</color>
+    <color name="stroke_strong">#CBE7EB</color>
+
+    <color name="chip_scrim">#8C0B2024</color>
+    <color name="chip_scrim_stroke">#33FFFFFF</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="white_dim">#BDD8DD</color>
+    <color name="error">#B3261E</color>
+
+    <color name="viewfinder">#0E1B1E</color>
+    <color name="viewfinder_stroke">#1E3236</color>
+</resources>
